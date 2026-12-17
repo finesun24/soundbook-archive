@@ -14,7 +14,7 @@ window.SOUNDBOOKS = [
     "title": "한강에 나타난 검은 그림자와 고죠 사또루",
     "description": "평화로운 저녁, 한강 위에 거대한 검은 그림자가 나타났어요! 서울을 어둠으로 뒤덮으려는 악당에 맞서 사또루와 친구들이 손을 맞잡는데, 과연 희망의 빛이 어둠을 물리칠 수 있을까요?",
     "cover": "02.webp",
-    "audio": "audio/02.mp3",
+    "audio": "audio/02.wav",
     "audioReady": true,
     "storyAuthor": "도씨",
     "soundbookProducer": "권혜진"
