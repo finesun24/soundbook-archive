@@ -3,7 +3,7 @@
     "id": "01",
     "title": "사이클로드: 마법 학교에 내려앉은 사파의 온기",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/01.webp",
+    "cover": "covers/01.png",
     "audio": "audio/01.mp3",
     "audioReady": false
   },
@@ -19,7 +19,7 @@
     "id": "03",
     "title": "용궁 대소동! ~사라진 토끼의 간~",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/03.webp",
+    "cover": "covers/03.png",
     "audio": "audio/03.mp3",
     "audioReady": false
   },
@@ -27,7 +27,7 @@
     "id": "04",
     "title": "몽실이와 폐허 아파트의 비밀",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/04.webp",
+    "cover": "covers/04.png",
     "audio": "audio/04.mp3",
     "audioReady": false
   },
@@ -35,7 +35,7 @@
     "id": "05",
     "title": "부엌에서 만난 친구들",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/05.webp",
+    "cover": "covers/05.png",
     "audio": "audio/05.mp3",
     "audioReady": false
   },
@@ -43,7 +43,7 @@
     "id": "06",
     "title": "편식 괴물이 사라진 날",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/06.webp",
+    "cover": "covers/06.png",
     "audio": "audio/06.mp3",
     "audioReady": false
   },
@@ -51,7 +51,7 @@
     "id": "07",
     "title": "내 마음속 거인의 용기",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/07.webp",
+    "cover": "covers/07.png",
     "audio": "audio/07.mp3",
     "audioReady": false
   },
@@ -59,7 +59,7 @@
     "id": "08",
     "title": "용기와 따돌림 극복",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/08.webp",
+    "cover": "covers/08.png",
     "audio": "audio/08.mp3",
     "audioReady": false
   },
@@ -67,7 +67,7 @@
     "id": "09",
     "title": "보리의 버블티 가게",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/09.webp",
+    "cover": "covers/09.png",
     "audio": "audio/09.mp3",
     "audioReady": false
   },
@@ -75,7 +75,7 @@
     "id": "10",
     "title": "엄마는 교장, 나는 초능력자",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/10.webp",
+    "cover": "covers/10.png",
     "audio": "audio/10.mp3",
     "audioReady": false
   },
@@ -83,7 +83,7 @@
     "id": "11",
     "title": "은퇴한 보스가 SSS급 킬러임",
     "description": "작품 소개는 추후 추가될 예정입니다.",
-    "cover": "covers/11.webp",
+    "cover": "covers/11.png",
     "audio": "audio/11.mp3",
     "audioReady": false
   }
