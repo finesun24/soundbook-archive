@@ -7,17 +7,17 @@ window.SOUNDBOOKS = [
     "audio": "audio/01.mp3",
     "audioReady": true,
     "storyAuthor": "써니",
-    "soundbookProducer": "박가현"
+    "soundbookProducer": "박하고냥이"
   },
   {
     "id": "02",
-    "title": "한강에 나타난 검은 그림자와 고죠 사또루",
-    "description": "평화로운 저녁, 한강 위에 거대한 검은 그림자가 나타났어요! 서울을 어둠으로 뒤덮으려는 악당에 맞서 사또루와 친구들이 손을 맞잡는데, 과연 희망의 빛이 어둠을 물리칠 수 있을까요?",
+    "title": "한강에 검은 그림자가 나타난 하루",
+    "description": "평화로운 저녁, 한강 위에 거대한 검은 그림자가 나타났어요! 서울을 어둠으로 뒤덮으려는 악당에 맞서 하루와 친구들이 손을 맞잡는데, 과연 희망의 빛이 어둠을 물리칠 수 있을까요?",
     "cover": "02.webp",
     "audio": "audio/02.wav",
     "audioReady": true,
     "storyAuthor": "도씨",
-    "soundbookProducer": "권혜진"
+    "soundbookProducer": "kokosa"
   },
   {
     "id": "03",
@@ -27,7 +27,7 @@ window.SOUNDBOOKS = [
     "audio": "audio/03.mp3",
     "audioReady": true,
     "storyAuthor": "랑",
-    "soundbookProducer": "김학래"
+    "soundbookProducer": "webster"
   },
   {
     "id": "04",
@@ -77,7 +77,7 @@ window.SOUNDBOOKS = [
     "audio": "audio/08.mp3",
     "audioReady": true,
     "storyAuthor": "달집사",
-    "soundbookProducer": "배주희"
+    "soundbookProducer": "판교불주먹"
   },
   {
     "id": "09",
@@ -87,7 +87,7 @@ window.SOUNDBOOKS = [
     "audio": "audio/09.mp3",
     "audioReady": true,
     "storyAuthor": "지수",
-    "soundbookProducer": "류보현"
+    "soundbookProducer": "Rbbh"
   },
   {
     "id": "10",
@@ -107,6 +107,6 @@ window.SOUNDBOOKS = [
     "audio": "audio/11.mp3",
     "audioReady": true,
     "storyAuthor": "만신",
-    "soundbookProducer": "신우석"
+    "soundbookProducer": "데굴데굴돌멩이"
   }
 ];
